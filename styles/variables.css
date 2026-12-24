@@ -1,1 +1,26 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  --font-main: "Inter", Arial, sans-serif;
+  --font-accent: "Press Start 2P", "Courier New", monospace;
+  --font-weight-body: 400;
+  --font-weight-title: 700;
+
+  --accent-color: #000;
+  --surface-color: #fff;
+  --label-stroke-color: #fff;
+  --like-color: #f00;
+  --background-color: #e7e7e7;
+  --dialog-overlay: rgb(0 0 0 / 75%);
+  --background-gradient:
+    repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(to bottom, #e7e7e7 0.01%, #1a1a1a 100%);
+
+  --layout-width: clamp(375px, 260.5634px + 30.5164vw, 700px);
+  --header-padding-block: clamp(120px, 117.5352px + 0.6573vw, 127px);
+  --header-logo-size: clamp(49px, 43.3662px + 1.5024vw, 65px);
+  --header-title-size: clamp(14px, 10.8309px + 0.8451vw, 23px);
+  --section-spacing: 100px;
+  --card-spacing: 50px;
+  --card-padding: 25px;
+  --border-width: 2px;
+}
