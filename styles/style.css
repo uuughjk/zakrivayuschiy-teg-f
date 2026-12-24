@@ -21,18 +21,10 @@
   margin-inline: auto;
 }
 
-.header,
-.card__label,
-.button,
-.dialog {
+.accent-font {
   font-family: var(--font-accent, "Courier New", monospace);
-  font-variation-settings: normal;
-}
-
-.card__label,
-.button,
-.dialog {
   font-size: 14px;
+  font-variation-settings: normal;
 }
 
 .header {
@@ -74,8 +66,8 @@
 .card__title {
   padding: 4px 10px;
   font-size: inherit;
-  font-weight: var(--font-weight-title, 700);
-  font-variation-settings: "wght" var(--font-weight-title, 700);
+  font-weight: var(--font-weight-title, 785);
+  font-variation-settings: "wght" var(--font-weight-title, 785);
   line-height: calc(22 / 18);
 }
 
@@ -142,7 +134,7 @@
     0 1px var(--label-stroke-color, #fff),
     1px 0 var(--label-stroke-color, #fff),
     0 -1px var(--label-stroke-color, #fff);
-  opacity: 0.85;
+  opacity: 0.5;
   mix-blend-mode: hard-light;
 }
 
@@ -155,8 +147,7 @@
   }
 }
 
-.card__body,
-.card__text {
+.card__stack {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--card-padding, 25px);
@@ -238,8 +229,7 @@
   transform: translateX(0);
 }
 
-.button__text,
-.button .floppy-icon {
+.button__content {
   position: relative;
   color: var(--surface-color, #fff);
   mix-blend-mode: difference;
@@ -269,7 +259,6 @@
 .dialog {
   inline-size: min(353px, calc(100% - 34px));
   max-inline-size: none;
-  max-block-size: calc(100dvb - 34px);
   overflow: auto;
   padding: 28px 38px;
   border: var(--border-width, 2px) solid var(--accent-color, #000);
